@@ -544,7 +544,7 @@ plans the episode.
 
 ---
 
-### 25. Sameet Shah - Rental Lease Review Graph
+### 25. Sameer Shah - Rental Lease Review Graph
 
 **Use Case:** A tenant pastes the key clauses of a rental agreement along with the
 monthly rent and city. The graph reviews the lease before they sign it.
