@@ -544,6 +544,26 @@ plans the episode.
 
 ---
 
+### 25. Sameet Shah - Rental Lease Review Graph
+
+**Use Case:** A tenant pastes the key clauses of a rental agreement along with the
+monthly rent and city. The graph reviews the lease before they sign it.
+
+**Specialist Node 1 - `check_payment_terms`**
+- Review rent, deposit, escalation, and late-fee clauses for fairness.
+
+**Specialist Node 2 - `spot_risky_clauses`**
+- Flag one-sided clauses on eviction, lock-in period, repairs, and penalties.
+
+**Specialist Node 3 - `list_tenant_questions`**
+- Write questions the tenant should ask the landlord before signing.
+
+**Decision Node:** Decide whether the lease is safe to sign or needs renegotiation.
+
+**Final Nodes:** `sign_ready_summary` and `renegotiation_checklist`.
+
+---
+
 ## Evaluation Criteria
 
 | Criteria | Points |
